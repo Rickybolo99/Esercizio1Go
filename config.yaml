@@ -1,0 +1,11 @@
+theme:
+  background_color: "#FFFACD"
+  primary_color: "#212121"
+  secondary_color: "#00ADD8"
+  font_family: "Arial"
+  font_size: 14
+layout:
+  margin_left: 20
+  margin_top: 20
+  margin_right: 20
+  margin_bottom: 20
